@@ -20,10 +20,18 @@ Predicting which bank customers are about to leave, so the bank can try to keep 
 Best model: **Random Forest with `class_weight='balanced'`** (`n_estimators = 100`, `max_depth = 10`).
 The test F1 of 0.63 passes the project target of 0.59, and an AUC-ROC of 0.86 shows the model separates churners from loyal customers well.
 
+## How to run
+```bash
+pip install -r requirements.txt
+jupyter notebook notebook.ipynb
+```
+The notebook expects the data at `/datasets/Churn.csv`. The data belongs to TripleTen, so it isn't included here.
+
 ## Tools
 Python, pandas, NumPy, scikit-learn, Jupyter Notebook
 
 ## Files
+- `requirements.txt`: Python packages needed
 - `notebook.ipynb`: the full workflow
 
 ---
